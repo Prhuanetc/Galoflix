@@ -1,0 +1,35 @@
+import React, { useState} from 'react';
+import { View, Text, Platform, TouchableOpacity, ScrollView } from 'react-native';
+import { StatusBar } from 'expo-status-bar';
+import { Bars3BottomLeftIcon, MagnifyingGlassIcon } from 'react-native-heroicons/outline';
+import { styles } from '../theme';
+import TrendingMovies from '../componentes/tTendingMovies';
+
+const ios = Platform.OS == "ios";
+
+export default function HomeScreen() {
+  return [TrendingMovies, ste] (
+    <View className="flex-1 bg-neutral-800">
+      <View className={ios ? "-mb-2" : "mb-8"}>
+        <StatusBar style='light' />
+        <View className="flex-row justify-between items-center mx-4 mt-8">
+          <TouchableOpacity>
+            <Bars3BottomLeftIcon size={30} strokeWidth={2} color="white" />
+          </TouchableOpacity>
+          <Text className="text-white text-3xl font-bold">
+            <Text style={styles.text}>GM</Text>ovies
+          </Text>
+          <TouchableOpacity>
+            <MagnifyingGlassIcon size={30} strokeWidth={2} color="white"/>
+          </TouchableOpacity>
+        </View>
+      </View>
+      <ScrollView
+        showsVerticalScrollIndicator={false}
+        contentContainerStyle={{paddingBottom: 10}}
+      >
+        <TrendingMovies data={trending} />
+      </ScrollView>
+    </View>
+  )
+}
