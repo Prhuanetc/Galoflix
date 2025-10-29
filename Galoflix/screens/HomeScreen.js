@@ -1,16 +1,17 @@
-import React, { useState} from 'react';
+import React, { useState } from 'react';
 import { View, Text, Platform, TouchableOpacity, ScrollView } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { Bars3BottomLeftIcon, MagnifyingGlassIcon } from 'react-native-heroicons/outline';
 import { styles } from '../theme';
-import TrendingMovies from '../componentes/tTendingMovies';
+import TrendingMovies from '../components/trendingMovies';
 
 const ios = Platform.OS == "ios";
 
 export default function HomeScreen() {
-  return [TrendingMovies, ste] (
+  const [trending, setTrending] = useState([1, 2, 3]);
+  return (
     <View className="flex-1 bg-neutral-800">
-      <View className={ios ? "-mb-2" : "mb-8"}>
+      <View className={ios ? "-mb-2" : "mb-3"}>
         <StatusBar style='light' />
         <View className="flex-row justify-between items-center mx-4 mt-8">
           <TouchableOpacity>

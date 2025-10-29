@@ -24,6 +24,7 @@ pacotes, usar 1 vez:
 npx expo install react-dom react-native-web @expo/metro-runtime
 npx expo install @react-native-community/slider
 npx expo install expo-av
+npm install react-native-worklets@^0.5.1
 
 ------------------------------
 
@@ -38,3 +39,11 @@ rede:
 npm i
 instalação do npx expo
 npx expo start --localhost --web
+
+
+
+
+
+
+
+
